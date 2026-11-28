@@ -1294,10 +1294,10 @@
         "userAdded": false
       },
       {
-        "file": "btn_wide_red_normal2.png",
+        "file": "Untitled Design (3).png",
         "kind": "image",
         "metadata": "",
-        "name": "btn_wide_red_normal2.png",
+        "name": "Untitled Design (3).png",
         "smoothed": true,
         "userAdded": false
       },
@@ -1422,6 +1422,54 @@
         "preloadAsSound": false,
         "preloadInCache": false,
         "userAdded": false
+      },
+      {
+        "file": "Untitled design(12).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Untitled design(12).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "đất.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "đất.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Untitled design(14).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Untitled design(14).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Untitled design(13).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Untitled design(13).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "btn_wide_red_normal2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "btn_wide_red_normal2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Untitled design(10).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Untitled design(10).png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -1483,7 +1531,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 0.6439363303975157,
+        "zoomFactor": 0.33172772981746573,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -1499,7 +1547,7 @@
               "name": "thung_hang"
             },
             {
-              "name": "NewTiledSprite2"
+              "name": "tuong"
             },
             {
               "name": "gach"
@@ -5334,7 +5382,7 @@
         {
           "assetStoreId": "",
           "height": 32,
-          "name": "NewTiledSprite2",
+          "name": "tuong",
           "persistentUuid": "eb505eaf-ea12-408d-9b0b-10f41c8594ab",
           "texture": "../../../Downloads/police_thief_assets/tuong.png",
           "type": "TiledSpriteObject::TiledSprite",
@@ -5508,7 +5556,7 @@
           "height": 128,
           "name": "Đất",
           "persistentUuid": "ac76be1b-5a5f-489c-b623-b45da9328502",
-          "texture": "../../../Downloads/police_thief_assets/đất.png",
+          "texture": "đất.png",
           "type": "TiledSpriteObject::TiledSprite",
           "width": 128,
           "variables": [],
@@ -5520,7 +5568,7 @@
           "height": 128,
           "name": "gach",
           "persistentUuid": "8529a812-b7fb-43d4-b631-cac916c7178e",
-          "texture": "../../../Downloads/Untitled Design (3).png",
+          "texture": "Untitled Design (3).png",
           "type": "TiledSpriteObject::TiledSprite",
           "width": 128,
           "variables": [],
@@ -5548,7 +5596,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "D:/Download/Untitled design(10).png",
+                      "image": "Untitled design(10).png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -5620,7 +5668,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "D:/Download/Untitled design(13).png",
+                      "image": "Untitled design(13).png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -5681,7 +5729,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "D:/Download/Untitled design(12).png",
+                      "image": "Untitled design(12).png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -5753,7 +5801,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "D:/Download/Untitled design(14).png",
+                      "image": "Untitled design(14).png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -8709,9 +8757,6 @@
             "objectName": "goal"
           },
           {
-            "objectName": "NewTiledSprite2"
-          },
-          {
             "objectName": "bangthongbao_thua"
           },
           {
@@ -8764,6 +8809,9 @@
           },
           {
             "objectName": "tro_ve"
+          },
+          {
+            "objectName": "tuong"
           }
         ]
       },
@@ -11283,7 +11331,7 @@
           "isLocked": false,
           "name": "UI thua",
           "renderingType": "",
-          "visibility": true,
+          "visibility": false,
           "cameras": [],
           "effects": [
             {
