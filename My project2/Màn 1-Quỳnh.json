@@ -1592,7 +1592,7 @@
       "title": "",
       "v": 249,
       "uiSettings": {
-        "grid": true,
+        "grid": false,
         "gridType": "rectangular",
         "gridWidth": 64,
         "gridHeight": 64,
@@ -1602,7 +1602,7 @@
         "gridOffsetZ": 0,
         "gridColor": 10401023,
         "gridAlpha": 0.8,
-        "snap": true,
+        "snap": false,
         "zoomFactor": 0.4621812815657481,
         "windowMask": false,
         "selectedLayer": "",
@@ -1884,7 +1884,7 @@
           "width": 256,
           "x": 576,
           "y": 704,
-          "zOrder": 12,
+          "zOrder": 5,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -1949,8 +1949,8 @@
           "name": "nha_2",
           "persistentUuid": "fa20585d-1665-49bd-82dc-8957bf4ca0da",
           "width": 315,
-          "x": 1116,
-          "y": 26,
+          "x": 1164,
+          "y": 23,
           "zOrder": 15,
           "numberProperties": [],
           "stringProperties": [],
@@ -1968,23 +1968,6 @@
           "width": 86,
           "x": 279,
           "y": 334,
-          "zOrder": 11,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 96,
-          "keepRatio": true,
-          "layer": "",
-          "name": "bui_cay",
-          "persistentUuid": "7ce7a002-052e-4ebd-91fe-cadd93b13663",
-          "width": 95,
-          "x": 328,
-          "y": 360,
           "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
@@ -2145,8 +2128,8 @@
           "name": "tree",
           "persistentUuid": "ae85599a-7bfa-4a2a-8b66-cb6898e8f664",
           "width": 299,
-          "x": 469,
-          "y": 21,
+          "x": 458,
+          "y": 2,
           "zOrder": 6,
           "numberProperties": [],
           "stringProperties": [],
@@ -2178,8 +2161,8 @@
           "name": "nha_4",
           "persistentUuid": "87482826-824b-45e7-81f0-91fbbc1bacab",
           "width": 328,
-          "x": 1272,
-          "y": 704,
+          "x": 1300,
+          "y": 713,
           "zOrder": 17,
           "numberProperties": [],
           "stringProperties": [],
@@ -2195,8 +2178,8 @@
           "name": "cay_5",
           "persistentUuid": "f4eb88fb-96b5-4673-8208-9540189119bb",
           "width": 230,
-          "x": 1102,
-          "y": 707,
+          "x": 1052,
+          "y": 638,
           "zOrder": 19,
           "numberProperties": [],
           "stringProperties": [],
@@ -2212,8 +2195,8 @@
           "name": "cay_5",
           "persistentUuid": "5cc6284c-d4c8-47f6-94bc-0510a2a95482",
           "width": 230,
-          "x": 1114,
-          "y": 768,
+          "x": 1067,
+          "y": 737,
           "zOrder": 19,
           "numberProperties": [],
           "stringProperties": [],
@@ -2229,8 +2212,8 @@
           "name": "cay_5",
           "persistentUuid": "f384d9ef-f145-4241-8842-dddcb164a47d",
           "width": 230,
-          "x": 1114,
-          "y": 858,
+          "x": 1074,
+          "y": 842,
           "zOrder": 19,
           "numberProperties": [],
           "stringProperties": [],
@@ -2247,8 +2230,8 @@
           "name": "cay_5",
           "persistentUuid": "9b296883-5065-4ca6-83a0-4d5623864463",
           "width": 230,
-          "x": 1560,
-          "y": 666,
+          "x": 1626,
+          "y": 640,
           "zOrder": 19,
           "numberProperties": [],
           "stringProperties": [],
@@ -2265,8 +2248,8 @@
           "name": "cay_5",
           "persistentUuid": "4ba542ee-ed3d-47f6-bf36-fa7438f79540",
           "width": 230,
-          "x": 1591,
-          "y": 791,
+          "x": 1628,
+          "y": 725,
           "zOrder": 19,
           "numberProperties": [],
           "stringProperties": [],
@@ -2299,7 +2282,7 @@
           "name": "Den_duong",
           "persistentUuid": "ce2bb7c2-65ed-4454-ade9-103c5c5d3633",
           "width": 83,
-          "x": 813,
+          "x": 768,
           "y": 170,
           "zOrder": 13,
           "numberProperties": [],
@@ -2817,8 +2800,8 @@
           "name": "Den_duong",
           "persistentUuid": "d7e8b66d-aaad-48b3-b878-58ee71247453",
           "width": 83,
-          "x": 1792,
-          "y": 170,
+          "x": 1839,
+          "y": 175,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -2834,7 +2817,7 @@
           "name": "Den_duong",
           "persistentUuid": "aaf5697b-8b0c-4ca0-8e1f-56927fcdcb5d",
           "width": 83,
-          "x": 1453,
+          "x": 1463,
           "y": 170,
           "zOrder": 13,
           "numberProperties": [],
@@ -2862,151 +2845,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 3,
-          "height": 402,
+          "height": 256,
           "keepRatio": true,
           "layer": "",
           "name": "nha_5",
           "persistentUuid": "0480b769-dcf5-493f-9904-ecc607809263",
-          "width": 409,
-          "x": 154,
-          "y": 717,
+          "width": 320,
+          "x": 192,
+          "y": 832,
           "zOrder": 21,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 99,
-          "keepRatio": true,
-          "layer": "",
-          "name": "bui_co",
-          "persistentUuid": "a7de93e7-8d3e-4c35-9e0e-fb1545d4fdac",
-          "width": 94,
-          "x": -19,
-          "y": 1002,
-          "zOrder": 18,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 99,
-          "keepRatio": true,
-          "layer": "",
-          "name": "bui_co",
-          "persistentUuid": "e0a985ce-cc2e-4f9d-84a2-f2aa5aba10cc",
-          "width": 94,
-          "x": 114,
-          "y": 1006,
-          "zOrder": 18,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 99,
-          "keepRatio": true,
-          "layer": "",
-          "name": "bui_co",
-          "persistentUuid": "9678b188-3376-4bdc-b05d-c2bb29d5f685",
-          "width": 94,
-          "x": 49,
-          "y": 1000,
-          "zOrder": 18,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 99,
-          "keepRatio": true,
-          "layer": "",
-          "name": "bui_co",
-          "persistentUuid": "4a2215d0-6de8-45d0-9433-8c269e814536",
-          "width": 94,
-          "x": 515,
-          "y": 1009,
-          "zOrder": 18,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 99,
-          "keepRatio": true,
-          "layer": "",
-          "name": "bui_co",
-          "persistentUuid": "8617a0ad-f7ea-472c-baa6-938b9d73b3a8",
-          "width": 94,
-          "x": 577,
-          "y": 1016,
-          "zOrder": 18,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 99,
-          "keepRatio": true,
-          "layer": "",
-          "name": "bui_co",
-          "persistentUuid": "278faddf-7024-4733-972e-847466ecea53",
-          "width": 94,
-          "x": 703,
-          "y": 1015,
-          "zOrder": 18,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 284,
-          "keepRatio": true,
-          "layer": "",
-          "name": "cay_3",
-          "persistentUuid": "9f0f78cc-7bda-48ca-a4f5-357e3544cab1",
-          "width": 329,
-          "x": 336,
-          "y": 726,
-          "zOrder": 20,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 99,
-          "keepRatio": true,
-          "layer": "",
-          "name": "bui_co",
-          "persistentUuid": "95201d65-a53d-4d46-b793-eaf8277347da",
-          "width": 94,
-          "x": 641,
-          "y": 1017,
-          "zOrder": 22,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -3089,8 +2936,8 @@
           "name": "tree",
           "persistentUuid": "fd57ca27-65c9-4493-870a-462d11a7f7a3",
           "width": 256,
-          "x": 576,
-          "y": 704,
+          "x": 581,
+          "y": 739,
           "zOrder": 44,
           "numberProperties": [],
           "stringProperties": [],
@@ -3106,8 +2953,8 @@
           "name": "tree",
           "persistentUuid": "03810d2f-2812-4e9f-ac2f-24f867b4e300",
           "width": 256,
-          "x": 576,
-          "y": 768,
+          "x": 581,
+          "y": 832,
           "zOrder": 44,
           "numberProperties": [],
           "stringProperties": [],
@@ -3125,7 +2972,7 @@
           "width": 256,
           "x": 576,
           "y": 832,
-          "zOrder": 44,
+          "zOrder": 5,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -3189,8 +3036,8 @@
           "name": "cay_3",
           "persistentUuid": "d290286f-d975-43b5-8052-bca4aaf20e68",
           "width": 256,
-          "x": 704,
-          "y": 192,
+          "x": 1535,
+          "y": 208,
           "zOrder": 5,
           "numberProperties": [],
           "stringProperties": [],
@@ -3272,8 +3119,8 @@
           "name": "cay_5",
           "persistentUuid": "bb66f1c0-b030-4032-a7f8-df5af1599519",
           "width": 230,
-          "x": 1578,
-          "y": 858,
+          "x": 1633,
+          "y": 827,
           "zOrder": 19,
           "numberProperties": [],
           "stringProperties": [],
@@ -3292,6 +3139,125 @@
           "x": 896,
           "y": 960,
           "zOrder": 43,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 91,
+          "keepRatio": true,
+          "layer": "",
+          "name": "bui_cay",
+          "persistentUuid": "d923e102-4198-4a00-9698-8469baaf0ee2",
+          "width": 86,
+          "x": 601,
+          "y": 352,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 84,
+          "keepRatio": true,
+          "layer": "",
+          "name": "bui_cay",
+          "persistentUuid": "a6de6ba9-bd00-4673-b9b5-4086d33ebd48",
+          "width": 84,
+          "x": 571,
+          "y": 368,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 84,
+          "keepRatio": true,
+          "layer": "",
+          "name": "bui_cay",
+          "persistentUuid": "3fb62893-17da-42dc-8e6f-a4baca43b3fb",
+          "width": 84,
+          "x": 110,
+          "y": 1123,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 84,
+          "keepRatio": true,
+          "layer": "",
+          "name": "bui_cay",
+          "persistentUuid": "ab4fdb04-8fea-4fbb-aa84-6ccefd78f701",
+          "width": 84,
+          "x": 179,
+          "y": 1122,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 84,
+          "keepRatio": true,
+          "layer": "",
+          "name": "bui_cay",
+          "persistentUuid": "8611ea8a-eaac-4bd4-9d24-34714cf5bf8d",
+          "width": 84,
+          "x": 244,
+          "y": 1123,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 84,
+          "keepRatio": true,
+          "layer": "",
+          "name": "bui_cay",
+          "persistentUuid": "169cdf6a-14dd-4cab-9970-15359fd252f6",
+          "width": 84,
+          "x": 608,
+          "y": 1118,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 84,
+          "keepRatio": true,
+          "layer": "",
+          "name": "bui_cay",
+          "persistentUuid": "2f39b2ea-ef41-431e-8773-c1027e78eab5",
+          "width": 84,
+          "x": 669,
+          "y": 1121,
+          "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -6032,7 +5998,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "sprite_pixel_30.png",
+                      "image": "Untitled design(13).png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -6048,20 +6014,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 4,
-                            "y": 4
+                            "x": 2,
+                            "y": 0
                           },
                           {
-                            "x": 264,
-                            "y": 4
+                            "x": 130,
+                            "y": 0
                           },
                           {
-                            "x": 264,
-                            "y": 128
+                            "x": 130,
+                            "y": 132
                           },
                           {
-                            "x": 4,
-                            "y": 128
+                            "x": 2,
+                            "y": 132
                           }
                         ]
                       ]
@@ -6165,7 +6131,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Untitled design(18).png",
+                      "image": "sprite_10.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -6181,20 +6147,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 15,
+                            "x": 2,
                             "y": 0
                           },
                           {
-                            "x": 117,
+                            "x": 26,
                             "y": 0
                           },
                           {
-                            "x": 117,
-                            "y": 132
+                            "x": 26,
+                            "y": 64
                           },
                           {
-                            "x": 15,
-                            "y": 132
+                            "x": 2,
+                            "y": 64
                           }
                         ]
                       ]
@@ -8064,7 +8030,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Untitled design(19).png",
+                      "image": "Untitled design(14).png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -8080,20 +8046,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 17
+                            "x": 0,
+                            "y": 0
                           },
                           {
-                            "x": 128,
-                            "y": 17
+                            "x": 132,
+                            "y": 0
                           },
                           {
-                            "x": 128,
-                            "y": 110
+                            "x": 132,
+                            "y": 132
                           },
                           {
-                            "x": 5,
-                            "y": 110
+                            "x": 0,
+                            "y": 132
                           }
                         ]
                       ]
@@ -12113,7 +12079,7 @@
       "title": "",
       "v": 249,
       "uiSettings": {
-        "grid": true,
+        "grid": false,
         "gridType": "rectangular",
         "gridWidth": 128,
         "gridHeight": 128,
@@ -12123,7 +12089,7 @@
         "gridOffsetZ": 0,
         "gridColor": 10401023,
         "gridAlpha": 0.8,
-        "snap": true,
+        "snap": false,
         "zoomFactor": 0.4097808498660897,
         "windowMask": false,
         "selectedLayer": "",
@@ -21602,6 +21568,16 @@
             },
             {
               "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Màn 2\"",
+                ""
+              ]
+            },
+            {
+              "type": {
                 "value": "Tween::TweenBehavior::AddObjectPositionXTween2"
               },
               "parameters": [
@@ -22363,7 +22339,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.3645833333333333,
+        "zoomFactor": 0.25314140012986214,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
